@@ -1,0 +1,386 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FlowCI - Continuous Integration & Deployment</title>
+
+    <meta name="description" content="Explore automated testing, continuous integration and deployment with FlowCI.">
+
+    <link rel="stylesheet" href="/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <nav class="navbar">
+        <a href="/" class="logo">
+            <span class="logo-icon">F</span>
+            FlowCI<span class="logo-dot">.</span>
+        </a>
+
+        <div class="nav-links" id="navLinks">
+            <a href="#home">Home</a>
+            <a href="#features">Features</a>
+            <a href="#pipeline">Pipeline</a>
+            <a href="#about">About</a>
+        </div>
+
+        <a href="https://github.com" target="_blank" class="nav-button">
+            GitHub ↗
+        </a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+            ☰
+        </button>
+    </nav>
+
+
+    <!-- HERO SECTION -->
+
+    <main>
+
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <div class="status-pill">
+                <span class="status-dot"></span>
+                AUTOMATION MADE SIMPLE
+            </div>
+
+            <h1>
+                Build faster.<br>
+                Test smarter.<br>
+                <span>Deploy with confidence.</span>
+            </h1>
+
+            <p class="hero-description">
+                A simple and powerful demonstration of modern CI/CD.
+                Automate your testing, build your application and
+                deliver code without the manual effort.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#pipeline" class="primary-button">
+                    Explore Pipeline →
+                </a>
+
+                <a href="#features" class="secondary-button">
+                    Discover Features
+                </a>
+
+            </div>
+
+            <div class="hero-stats">
+
+                <div>
+                    <h3>100%</h3>
+                    <p>Automated Workflow</p>
+                </div>
+
+                <div>
+                    <h3>24/7</h3>
+                    <p>Ready to Deploy</p>
+                </div>
+
+                <div>
+                    <h3>3+</h3>
+                    <p>Pipeline Stages</p>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- TERMINAL CARD -->
+
+        <div class="terminal-card">
+
+            <div class="terminal-header">
+
+                <div class="terminal-dots">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+
+                <p>deployment.log</p>
+
+                <span class="terminal-live">● LIVE DEMO</span>
+
+            </div>
+
+            <div class="terminal-body">
+
+                <p class="terminal-comment">
+                    // Your deployment workflow
+                </p>
+
+                <p>
+                    <span class="terminal-purple">const</span>
+                    pipeline =
+                </p>
+
+                <p class="indent">
+                    <span class="terminal-blue">"CI/CD"</span>;
+                </p>
+
+                <br>
+
+                <p class="terminal-comment">
+                    // Executing pipeline...
+                </p>
+
+                <div class="terminal-step">
+                    <span class="terminal-check">✓</span>
+                    Code pushed to GitHub
+                    <span class="terminal-success">DONE</span>
+                </div>
+
+                <div class="terminal-step">
+                    <span class="terminal-check">✓</span>
+                    Dependencies installed
+                    <span class="terminal-success">DONE</span>
+                </div>
+
+                <div class="terminal-step">
+                    <span class="terminal-check">✓</span>
+                    Automated tests passed
+                    <span class="terminal-success">DONE</span>
+                </div>
+
+                <div class="terminal-step">
+                    <span class="terminal-check">✓</span>
+                    Application built
+                    <span class="terminal-success">DONE</span>
+                </div>
+
+                <div class="terminal-step">
+                    <span class="terminal-check">✓</span>
+                    Deployment triggered
+                    <span class="terminal-success">DONE</span>
+                </div>
+
+                <br>
+
+                <div class="deployment-success">
+                    <span>●</span>
+                    DEPLOYMENT SUCCESSFUL
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FEATURES -->
+
+    <section class="features section-container" id="features">
+
+        <div class="section-heading">
+
+            <span class="section-label">WHY FLOWCI?</span>
+
+            <h2>Everything works together.</h2>
+
+            <p>
+                From writing code to delivering applications,
+                automate every important step.
+            </p>
+
+        </div>
+
+
+        <div class="feature-grid">
+
+            <article class="feature-card">
+
+                <div class="feature-icon purple">⌘</div>
+
+                <h3>Continuous Integration</h3>
+
+                <p>
+                    Automatically integrate code changes,
+                    install dependencies and run tests.
+                </p>
+
+                <span class="feature-tag">01 / CI</span>
+
+            </article>
+
+
+            <article class="feature-card">
+
+                <div class="feature-icon blue">⚡</div>
+
+                <h3>Automated Testing</h3>
+
+                <p>
+                    Find bugs early with automated test cases
+                    before your application goes live.
+                </p>
+
+                <span class="feature-tag">02 / TEST</span>
+
+            </article>
+
+
+            <article class="feature-card">
+
+                <div class="feature-icon green">↗</div>
+
+                <h3>Continuous Deployment</h3>
+
+                <p>
+                    Deliver successful builds to your hosting
+                    environment automatically.
+                </p>
+
+                <span class="feature-tag">03 / CD</span>
+
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- PIPELINE -->
+
+    <section class="pipeline-section" id="pipeline">
+
+        <div class="section-container">
+
+            <div class="section-heading">
+
+                <span class="section-label">THE WORKFLOW</span>
+
+                <h2>From code to production.</h2>
+
+                <p>
+                    Every change moves through a series of
+                    automated steps.
+                </p>
+
+            </div>
+
+
+            <div class="pipeline-grid">
+
+                <div class="pipeline-card">
+                    <span class="pipeline-number">01</span>
+                    <div class="pipeline-icon">⌨</div>
+                    <h3>Code</h3>
+                    <p>Write and update your application.</p>
+                </div>
+
+                <div class="pipeline-arrow">→</div>
+
+                <div class="pipeline-card">
+                    <span class="pipeline-number">02</span>
+                    <div class="pipeline-icon">⇧</div>
+                    <h3>Push</h3>
+                    <p>Upload changes to GitHub.</p>
+                </div>
+
+                <div class="pipeline-arrow">→</div>
+
+                <div class="pipeline-card">
+                    <span class="pipeline-number">03</span>
+                    <div class="pipeline-icon">✓</div>
+                    <h3>Test</h3>
+                    <p>Automatically check your code.</p>
+                </div>
+
+                <div class="pipeline-arrow">→</div>
+
+                <div class="pipeline-card">
+                    <span class="pipeline-number">04</span>
+                    <div class="pipeline-icon">☁</div>
+                    <h3>Deploy</h3>
+                    <p>Release your application.</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT -->
+
+    <section class="about section-container" id="about">
+
+        <div class="about-content">
+
+            <span class="section-label">ABOUT THE PROJECT</span>
+
+            <h2>Learn automation by building something real.</h2>
+
+            <p>
+                FlowCI is a hands-on learning project designed
+                to demonstrate how developers automate the
+                software development lifecycle using modern tools.
+            </p>
+
+            <a href="https://github.com" target="_blank" class="primary-button">
+                Explore GitHub →
+            </a>
+
+        </div>
+
+        <div class="tech-stack">
+
+            <span class="tech-item">Node.js</span>
+            <span class="tech-item">Express.js</span>
+            <span class="tech-item">GitHub Actions</span>
+            <span class="tech-item">Jest</span>
+            <span class="tech-item">Supertest</span>
+            <span class="tech-item">Render</span>
+
+        </div>
+
+    </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <a href="/" class="logo">
+            <span class="logo-icon">F</span>
+            FlowCI<span class="logo-dot">.</span>
+        </a>
+
+        <p>
+            Built to understand. Automated to deliver.
+        </p>
+
+        <p class="copyright">
+            © 2026 FlowCI. Learning project.
+        </p>
+
+    </footer>
+
+
+    <script src="/script.js"></script>
+
+</body>
+</html>
