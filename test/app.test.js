@@ -7,7 +7,7 @@ describe("CI/CD Application Tests", () => {
 
         const response = await request(app).get("/");
 
-        expect(response.status).toBe(200);
+        expect(response.status).toBe(500);
 
         expect(response.text).toBe(
             "Welcome to CI/CD Learning project!"
